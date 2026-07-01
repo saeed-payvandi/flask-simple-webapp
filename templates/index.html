@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for("static", filename="css/style.css") }}">
+    <title>Home</title>
+</head>
+<body>
+    <h1>Hello, this is the Home page!</h1>
+    <h4>Hello {{ name }}</h4>
+    <p>You are {{ age }} years old</p>
+    <h3>Your favorite colors are:</h3>
+    <ul>
+        {% for color in colors %}
+            <li>{{ color|capitalize }}</li>
+        {% endfor %}
+    </ul>
+
+    <script src="{{ url_for("static", filename="js/script.js") }}"></script>
+</body>
+</html>
